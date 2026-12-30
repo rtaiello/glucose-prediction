@@ -12,7 +12,7 @@ Glucose Prediction using [Replace-BG Dataset](https://www.ncbi.nlm.nih.gov/pmc/a
 ## Installation
 
 ```bash
-pip install git+ssh://git@github.com/rtaiello/glucose-prediction.git
+pip install git+https://github.com/rtaiello/glucose-prediction.git
 ```
 
 ## Quickstart
