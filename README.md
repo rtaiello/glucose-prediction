@@ -12,14 +12,14 @@ Glucose Prediction using [Replace-BG Dataset](https://www.ncbi.nlm.nih.gov/pmc/a
 ## Installation
 
 ```bash
-pip install git+https://github.com/rtaiello/glucose-prediction.git
+pip install git+https://github.com/rtaiello/glucose_prediction.git
 ```
 
 ## Quickstart
 
 - Download `REPLACE-BG-Dataset.zip` from this [link](https://public.jaeb.org/datasets/diabetes);
 - `unzip` it and move `HDeviceBolus.txt`, `HDeviceCGM.txt`, `HDeviceWizard.txt` and `HScreening.txt` to `data/original` folder;
-- Run preprocessing notebook, [preprocessing.ipynb](https://github.com/rtaiello/glucose-prediction/blob/main/src/glucose_prediction/preprocessing.ipynb)
+- Run preprocessing notebook, [preprocessing.ipynb](https://github.com/rtaiello/glucose_prediction/blob/main/src/glucose_prediction/preprocessing.ipynb)
 
 ## Development installation
 
