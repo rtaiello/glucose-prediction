@@ -1,6 +1,6 @@
 site_name: glucose-prediction
 site_description: glucose_prediction
-repo_url: https://github.com/rtaiello/glucose-prediction
+repo_url: https://github.com/rtaiello/glucose_prediction
 
 nav:
   - Home: index.md

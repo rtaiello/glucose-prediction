@@ -26,8 +26,8 @@ pip install git+https://github.com/rtaiello/glucose_prediction.git
 Setup the development environment:
 
 ```bash
-git clone git@github.com:rtaiello/glucose-prediction.git
-cd glucose-prediction
+git clone https://github.com/rtaiello/glucose_prediction.git
+cd glucose_prediction
 uv venv
 source .venv/bin/activate
 uv sync --extra dev
